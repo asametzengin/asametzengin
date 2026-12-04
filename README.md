@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi there, I'm Samet Zengin 👋
 
-<!--
-**asametzengin/asametzengin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior IT Specialist | Information Technologies
 
-Here are some ideas to get you started:
+I'm interested in Information Technology, System Administration, and Cloud Technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have experience with C# desktop application development and PHP backend development. I'm currently improving my skills in Linux system administration and Docker.
+
+---
+
+### 🛠️ Technical Skills
+
+- **Programming:** C#, Java, PHP
+- **Database:** Microsoft SQL Server
+- **Operating Systems:** Linux
+- **Containerization:** Docker
+- **Web Technologies:** HTML, CSS
+
+### 🚀 Featured Project
+
+**Vehicle Rental Automation**
+
+A desktop application developed using C# Windows Forms and Microsoft SQL Server.
+
+- Vehicle management
+- Customer management
+- Rental operations
+- Payment management
+
+### 📚 Currently Learning
+
+- Linux System Administration
+- Docker & Containerization
+- Cloud Technologies
+
+### 📫 Contact
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/samet-zengin-b2b953283/)
+- Location: Istanbul, Türkiye
